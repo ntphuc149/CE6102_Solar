@@ -1,0 +1,13 @@
+ultralytics==8.4.207
+torch
+timm
+numpy
+pandas
+opencv-python-headless
+shapely>=2.0
+scikit-learn
+joblib
+huggingface_hub
+bert-score
+transformers
+pytest
